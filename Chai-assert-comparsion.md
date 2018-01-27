@@ -13,3 +13,12 @@
 | [isBelow()](http://chaijs.com/api/assert/#method_isbelow) | toBeLessThan() |
 | [isAtMost()](http://chaijs.com/api/assert/#method_isatmost) | toBeLessThanOrEqual() |
 | [isTrue()](http://chaijs.com/api/assert/#method_istrue) | toBeTrue() |
+| [isNotTrue()](http://chaijs.com/api/assert/#method_isnottrue) | not.toBeTrue() |
+| [isFalse()](http://chaijs.com/api/assert/#method_isfalse) | toBeFalse() |
+| [isNotFalse()](http://chaijs.com/api/assert/#method_isnotfalse) | not.toBeFalse() |
+| [isNull()](http://chaijs.com/api/assert/#method_isnull) | toBeNull() |
+| [isNotNull()](http://chaijs.com/api/assert/#method_isnotnull) | not.toBeNull() |
+| [isNaN()](http://chaijs.com/api/assert/#method_isnan) | toBeNaN() |
+| [isNotNaN()](http://chaijs.com/api/assert/#method_isnotnan) | not.toBeNaN() |
+| [exists()](http://chaijs.com/api/assert/#method_exists) | toExists() |
+| [notExists()](http://chaijs.com/api/assert/#method_exists) | not.toExists() |
