@@ -30,4 +30,10 @@
 | [isNotString()](http://chaijs.com/api/assert/#method_isnotstring) | not.toBeString() |
 | [isNumber()](http://chaijs.com/api/assert/#method_isnumber) | toBeNumeric() |
 | [isNotNumber()](http://chaijs.com/api/assert/#method_isnotnumber) | not.toBeNumeric() |
-| [isFinite()](http://chaijs.com/api/assert/#method_isfinite) | |
+| [isFinite()](http://chaijs.com/api/assert/#method_isfinite) | toBeFinite() |
+| [isBoolean()](http://chaijs.com/api/assert/#method_isboolean) | toBeBoolean() |
+| [isNotBoolean()](http://chaijs.com/api/assert/#method_isnotboolean) | not.toBeBoolean() |
+| [typeOf()](http://chaijs.com/api/assert/#method_typeof) | toBeTypeOf() |
+| [notTypeOf()](http://chaijs.com/api/assert/#method_nottypeof) | not.toBeTypeOf() |
+| [instanceOf()](http://chaijs.com/api/assert/#method_instanceof) | toBeInstanceOf() |
+| [notInstanceOf()](http://chaijs.com/api/assert/#method_instanceof) | not.toBeInstanceOf() |
