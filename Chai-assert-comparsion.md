@@ -22,3 +22,7 @@
 | [isNotNaN()](http://chaijs.com/api/assert/#method_isnotnan) | not.toBeNaN() |
 | [exists()](http://chaijs.com/api/assert/#method_exists) | toExists() |
 | [notExists()](http://chaijs.com/api/assert/#method_exists) | not.toExists() |
+| [isUndefined()](http://chaijs.com/api/assert/#method_isundefined) | toBeUndefined() |
+| [isDefined()](http://chaijs.com/api/assert/#method_isdefined) | not.toBeUndefined() |
+| [isFunction()](http://chaijs.com/api/assert/#method_isfunction) | toBeFunction() |
+| [isNotFunction()](http://chaijs.com/api/assert/#method_isnotfunction) | not.toBeFunction() |
