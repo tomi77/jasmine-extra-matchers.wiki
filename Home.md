@@ -1,1 +1,1 @@
-Welcome to the jasmine-extra-matchers wiki!
+[Chai assert comparsion](Chai-assert-comparsion)
