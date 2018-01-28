@@ -36,4 +36,6 @@
 | [typeOf()](http://chaijs.com/api/assert/#method_typeof) | toBeTypeOf() |
 | [notTypeOf()](http://chaijs.com/api/assert/#method_nottypeof) | not.toBeTypeOf() |
 | [instanceOf()](http://chaijs.com/api/assert/#method_instanceof) | toBeInstanceOf() |
-| [notInstanceOf()](http://chaijs.com/api/assert/#method_instanceof) | not.toBeInstanceOf() |
+| [notInstanceOf()](http://chaijs.com/api/assert/#method_notinstanceof) | not.toBeInstanceOf() |
+| [include()](http://chaijs.com/api/assert/#method_include) | toContain() |
+| [notInclude()](http://chaijs.com/api/assert/#method_notinclude) | not.toContain() |
