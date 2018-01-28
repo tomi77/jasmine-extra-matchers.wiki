@@ -26,3 +26,8 @@
 | [isDefined()](http://chaijs.com/api/assert/#method_isdefined) | not.toBeUndefined() |
 | [isFunction()](http://chaijs.com/api/assert/#method_isfunction) | toBeFunction() |
 | [isNotFunction()](http://chaijs.com/api/assert/#method_isnotfunction) | not.toBeFunction() |
+| [isString()](http://chaijs.com/api/assert/#method_isstring) | toBeString() |
+| [isNotString()](http://chaijs.com/api/assert/#method_isnotstring) | not.toBeString() |
+| [isNumber()](http://chaijs.com/api/assert/#method_isnumber) | toBeNumeric() |
+| [isNotNumber()](http://chaijs.com/api/assert/#method_isnotnumber) | not.toBeNumeric() |
+| [isFinite()](http://chaijs.com/api/assert/#method_isfinite) | |
