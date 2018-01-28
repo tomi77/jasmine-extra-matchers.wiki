@@ -1,1 +1,1 @@
-[Chai assert comparsion](Chai-assert-comparsion)
+[Chai assert comparsion](../Chai-assert-comparsion)
