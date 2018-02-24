@@ -39,3 +39,17 @@
 | [notInstanceOf()](http://chaijs.com/api/assert/#method_notinstanceof) | not.toBeInstanceOf() |
 | [include()](http://chaijs.com/api/assert/#method_include) | toContain() |
 | [notInclude()](http://chaijs.com/api/assert/#method_notinclude) | not.toContain() |
+| [deepInclude()](http://chaijs.com/api/assert/#method_deepinclude) | toEqual() |
+| [notDeepInclude()](http://chaijs.com/api/assert/#method_notdeepinclude) | not.toEqual() |
+| [nestedInclude()](http://chaijs.com/api/assert/#method_nestedinclude) | - |
+| [notNestedInclude()](http://chaijs.com/api/assert/#method_notnestedinclude) | - |
+| [deepNestedInclude()](http://chaijs.com/api/assert/#method_deepnestedinclude) | - |
+| [notDeepNestedInclude()](http://chaijs.com/api/assert/#method_notdeepnestedinclude) | - |
+| [ownInclude()](http://chaijs.com/api/assert/#method_owninclude) | - |
+| [notOwnInclude()](http://chaijs.com/api/assert/#method_notowninclude) | - |
+| [deepOwnInclude()](http://chaijs.com/api/assert/#method_deepowninclude) | - |
+| [notDeepOwnInclude()](http://chaijs.com/api/assert/#method_notdeepowninclude) | - |
+| [match()](http://chaijs.com/api/assert/#method_match) | toMatch() |
+| [notMatch()](http://chaijs.com/api/assert/#method_notmatch) | not.toMatch() |
+| [property()](http://chaijs.com/api/assert/#method_property) | hasProperty() |
+| [notProperty()](http://chaijs.com/api/assert/#method_notproperty) | not.hasProperty() |
